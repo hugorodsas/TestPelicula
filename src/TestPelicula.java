@@ -1,5 +1,6 @@
 public class TestPelicula {
     public static  void main(String[] args){
+        //Creamos una pelicula y mostramos los datos
         Pelicula pelicula = new Pelicula("Los hombre de hierro","Skaspierre",180);
 
         System.out.println("Datos de la pelicula");
