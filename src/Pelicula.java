@@ -1,8 +1,9 @@
 public class Pelicula {
+    //Creamos las variables
     private String titulo;
     private String director;
     private int duracionMinutos;
-
+    //Hacemos el constructor y los getters y los setters
     public Pelicula(String titulo, String director, int duracionMinutos) {
         this.titulo = titulo;
         this.director = director;
@@ -16,7 +17,7 @@ public class Pelicula {
     public String getTitulo() {
         return titulo;
     }
-
+    //miramos que el titulo y el director no esten vacios
     public void setTitulo(String titulo) {
         if(titulo==null||titulo.trim().isEmpty()){
             throw new IllegalArgumentException("El titulo no puede estar vacio o nulo");
@@ -38,7 +39,7 @@ public class Pelicula {
     public int getDuracionMinutos() {
         return duracionMinutos;
     }
-
+    //miramos que los minutos no sean negativos
     public void setDuracionMinutos(int duracionMinutos) {
         if (duracionMinutos<=0){
             throw new IllegalArgumentException("Tiene que ser mayor que cero");
